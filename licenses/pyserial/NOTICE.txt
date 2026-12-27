@@ -1,0 +1,2 @@
+BSD
+https://github.com/pyserial/pyserial/blob/v3.5/LICENSE.txt

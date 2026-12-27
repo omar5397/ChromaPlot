@@ -1,0 +1,110 @@
+[
+  {
+    "name": "Yellow",
+    "hex_color": "#eab308",
+    "enabled": false,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Orange",
+    "hex_color": "#ea580c",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Skin Light",
+    "hex_color": "#f2c9a0",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Skin Medium",
+    "hex_color": "#c68863",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Skin Dark",
+    "hex_color": "#7a4a2b",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Brown",
+    "hex_color": "#8b5a2b",
+    "enabled": true,
+    "tip_mm": 0.7
+  },
+  {
+    "name": "Red",
+    "hex_color": "#dc2626",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Pink",
+    "hex_color": "#db2777",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Magenta",
+    "hex_color": "#d946ef",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Purple",
+    "hex_color": "#7c3aed",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Blue",
+    "hex_color": "#2563eb",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Cyan",
+    "hex_color": "#06b6d4",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Teal",
+    "hex_color": "#0d9488",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Green",
+    "hex_color": "#16a34a",
+    "enabled": true,
+    "tip_mm": 0.8
+  },
+  {
+    "name": "Light Gray",
+    "hex_color": "#cbd5e1",
+    "enabled": true,
+    "tip_mm": 0.7
+  },
+  {
+    "name": "Cool Gray",
+    "hex_color": "#64748b",
+    "enabled": true,
+    "tip_mm": 0.7
+  },
+  {
+    "name": "Charcoal",
+    "hex_color": "#374151",
+    "enabled": true,
+    "tip_mm": 0.7
+  },
+  {
+    "name": "Black",
+    "hex_color": "#18181b",
+    "enabled": true,
+    "tip_mm": 0.6
+  }
+]

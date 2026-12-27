@@ -1,0 +1,13 @@
+# ChromaPlot GRBL Studio — Python dependencies
+# Verified against the imports in src/ (numpy, cv2, PIL, serial)
+# and the package names recorded under licenses/.
+#
+# NOTE: tkinter is NOT installed from PyPI. It ships with the system
+# Python installation (on Linux it may need the distro package,
+# e.g. "python3-tk" on Debian/Ubuntu). Verify with:
+#   python -c "import tkinter"
+numpy>=1.26
+# OpenCV 5 removed cv2.CascadeClassifier, which face detection uses.
+opencv-python-headless>=4.8,<5
+Pillow>=10.0
+pyserial>=3.5

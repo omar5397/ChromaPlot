@@ -1,0 +1,22 @@
+{
+  "width": 297.0,
+  "height": 210.0,
+  "sx": 5.0,
+  "sy": 5.0,
+  "invert_x": false,
+  "invert_y": false,
+  "baud": 115200,
+  "pen_up_s": 80,
+  "pen_down_s": 40,
+  "servo_hold_at_up": true,
+  "settle_ms": 500,
+  "travel_feed": 250.0,
+  "draw_feed": 250.0,
+  "park_on_swap": true,
+  "park_x": 148.5,
+  "park_y": 15.0,
+  "use_grbl_jog": true,
+  "max_rate": 250.0,
+  "acceleration": 5.0,
+  "junction_deviation": 0.05
+}

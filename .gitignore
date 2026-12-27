@@ -1,0 +1,47 @@
+# Python bytecode, environments and test output
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# PyInstaller outputs. Keep src/main.spec under version control.
+/build/
+/dist/
+/src/build/
+/src/dist/
+*.egg-info/
+*.exe
+*.zip
+
+# Arduino build products. Keep the .ino tabs and shared header.
+*.elf
+*.hex
+*.eep
+*.o
+
+# Simulation traces, generated calibration files and local backups
+/logs/
+*.log
+/config/*.tmp
+/config/marker-palette-backup-*.json
+calibration-sheet.gcode
+calibration-sheet.nc
+*.bak
+
+# Local environment files, editor settings and OS metadata
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+Desktop.ini
